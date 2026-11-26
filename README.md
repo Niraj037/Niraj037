@@ -1,9 +1,9 @@
 <div align="center">
 
-# 👋 Hi, I'm Niraj
+# 👋 Hi, I'm Niraj 🦓
 
 ✨ UI/UX Designer | 🛠️ Frontend Developer | 🔐 Emerging Cybersecurity Apprentice  
-Founder of **Within Brackets**, a design-led studio for digital experiences.
+i like drake btw 👌🦉
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=23&pause=1000&color=4F94EF&center=true&vCenter=true&width=500&lines=Design.+Build.+Secure.;Always+Learning.">
 
