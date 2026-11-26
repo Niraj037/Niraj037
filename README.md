@@ -21,13 +21,6 @@ Founder of **Within Brackets**, a design-led studio for digital experiences.
 
 ---
 
-## 🏢 Experience
-
-- **Founder** → *Within Brackets* (freelance studio for product design, branding & UI)  
-- **Frontend Developer Intern** → *Netpool Technologies Pvt Ltd*
-
----
-
 ## 🛠 Tech & Tools
 
 <div align="center">
